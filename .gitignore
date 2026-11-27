@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 抓取产物（可能含个人信息，绝不入库）
+osint/
+corpus/
+gov/
+pages*.jsonl
+*.txt.parsed
+files/
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
